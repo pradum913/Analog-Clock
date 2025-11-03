@@ -1,0 +1,117 @@
+body {
+    background-color: darksalmon;
+    display: flex;
+    justify-content: center;
+}
+
+.circle {
+    position: absolute;
+    top: 170px;
+    height: 350px;
+    width: 350px;
+    border-radius: 50%;
+    border: 5px solid grey;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    background-color: rgba(180, 224, 224, 0.8);
+    
+}
+
+.logo {
+    position: absolute;
+    left: 135px;
+    top: 75px;
+
+    height: 48px;
+    width: 84px;
+    background-image: url(rolex.png);
+    background-size: cover;
+}
+
+.centre {
+    z-index: 5;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50% ,-50%);
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-color: brown;
+
+}
+
+#no12 {
+    position: absolute;
+    left: 160px;
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    font-size: 25px;
+    font-family: serif;
+}
+#no6 {
+    position: absolute;
+    left: 170px;
+    bottom: 2px;
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+    font-family: serif;
+        font-weight: 600;
+
+}
+#no3 {
+    position: absolute;
+    right: 5px;
+    top: 165px;
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+    font-family: serif;
+        font-weight: 600;
+
+}
+#no9 {
+    position: absolute;
+    left: 7px;
+    top: 165px;
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+    font-family: serif;
+        font-weight: 600;
+
+}
+
+.arrows {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.arrows div {
+    width: 7px;
+    height: 100px;
+    position: absolute;
+    bottom: 50%;
+background-color: white;
+box-shadow: 1px 1px 2px rgba(0,0,0,.7);
+border-radius: 50% 50% 0 0;
+transform-origin: bottom center;
+z-index: 3;
+}
+
+.arrows .hour {
+    height: 80px;
+    transform: rotate(30deg) ;
+}
+.arrows .second {
+    height: 130px;
+    background-color: goldenrod;
+    transform: rotate(250deg);
+}
+.arrows .minute {
+    height: 110px;
+    background-color: yellow;
+}
